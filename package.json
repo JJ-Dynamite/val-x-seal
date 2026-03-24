@@ -1,0 +1,43 @@
+{
+  "name": "val-x-seal",
+  "version": "0.2.0",
+  "description": "Convert Markdown to PDF/DOCX with letterhead, watermark, themes, and signature placeholders. For val-x; generally usable.",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "val-x-seal": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "generate-themes": "node scripts/generate-themes.js",
+    "generate-theme-list": "node scripts/generate-theme-list.js",
+    "generate-default-config": "node scripts/generate-default-config.js",
+    "generate-templates": "node scripts/generate-templates.js",
+    "init-input": "node scripts/init-input-dirs.js",
+    "dev": "tsx src/cli.ts",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["markdown", "pdf", "docx", "letterhead", "watermark", "signature", "val-x", "docuseal", "cli"],
+  "author": "",
+  "license": "MIT",
+  "files": ["dist", "assets", "themes"],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "chalk": "^5.3.0",
+    "marked": "^12.0.0",
+    "md-to-pdf": "^5.2.5",
+    "@mohtasham/md-to-docx": "^2.8.0",
+    "googleapis": "^140.0.0",
+    "dotenv": "^16.4.5",
+    "strip-ansi": "^7.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "tsx": "^4.7.0"
+  }
+}

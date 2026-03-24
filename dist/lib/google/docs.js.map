@@ -1,0 +1,1 @@
+{"version":3,"file":"docs.js","sourceRoot":"","sources":["../../../src/lib/google/docs.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,iBAAiB,EAAE,MAAM,aAAa,CAAC;AAOhD;;;GAGG;AACH,MAAM,CAAC,KAAK,UAAU,mBAAmB,CACvC,SAAiB,EACjB,QAAgB,EAChB,WAA0B,EAAE;IAE5B,MAAM,IAAI,GAAG,iBAAiB,CAAC,SAAS,EAAE,MAAM,CAAC,CAAC;IAClD,MAAM,IAAI,KAAK,CACb,6CAA6C;QAC3C,uGAAuG,CAC1G,CAAC;AACJ,CAAC"}

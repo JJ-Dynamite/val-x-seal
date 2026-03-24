@@ -1,0 +1,27 @@
+/* Preset theme: document colors and fonts */
+body {
+  font-family: system-ui, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+  background-color: #fefbec;
+  color: #6e6b5e;
+  line-height: 1.5;
+}
+h1, h2, h3, h4, h5, h6 { color: #6e6b5e; }
+a { color: #1fad83; }
+blockquote {
+  border-left: 4px solid #1fad83;
+  margin-left: 0;
+  padding-left: 1rem;
+  color: #999580;
+}
+pre, code {
+  font-family: ui-monospace, "Cascadia Code", "Source Code Pro", Menlo, monospace;
+}
+pre {
+  background: #e8e4cf;
+  color: #6e6b5e;
+  padding: 0.75rem 1rem;
+  border-radius: 4px;
+  border: 1px solid #a6a28c;
+}
+th, td { border: 1px solid #a6a28c; }
+th { background: #e8e4cf; color: #6e6b5e; }
